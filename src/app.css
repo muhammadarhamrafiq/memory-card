@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "Typological";
+    src: url("./assets/fonts/typologic-demo/TypologicDEMO-Normal.ttf") format("truetype");
+}
+
+@layer base {
+    html, body{
+        @apply w-full min-h-[100vh] bg-no-repeat bg-cover bg-center;
+        background-image: url("./assets/background.jpg");
+    }
+
+    .card:hover{
+        box-shadow: -4px 0px 25px 0px var(--shadow-color), 4px 0px 25px 0px var(--shadow-color);
+    }
+}
+
+@theme {
+    --font-typological: "Typological", serif;
+}
